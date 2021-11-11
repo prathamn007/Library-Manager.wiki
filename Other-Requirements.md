@@ -1,4 +1,3 @@
-## Other Requirements
 - Since the browsers do not usually support PUT and DELETE methods for forms (see [here](http://www.packetizer.com/ws/rest.html)), we will be using ***method override*** to implement them. 
 ```
 npm i method-override
