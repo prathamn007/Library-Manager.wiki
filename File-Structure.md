@@ -1,0 +1,1 @@
+This project follows the [MVC Architecture](https://towardsdatascience.com/everything-you-need-to-know-about-mvc-architecture-3c827930b4c1) for setting up the file structure. The controller is the *routes* folder in this setup. *Ejs* is used as the templating engine for this project.
